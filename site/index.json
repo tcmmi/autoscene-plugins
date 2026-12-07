@@ -1,9 +1,9 @@
 {
   "catalogVersion": 1,
   "epoch": 1,
-  "seq": 7,
-  "published": 1796052925,
-  "expires": 1798644925,
+  "seq": 8,
+  "published": 1796657540,
+  "expires": 1799249540,
   "plugins": [
     {
       "id": "dev.autoscene.discord-notify",
